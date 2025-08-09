@@ -20589,36 +20589,33 @@ input[type="time"]::-webkit-calendar-picker-indicator {
   margin: 0 auto 40px auto;
   line-height: 1.6;
 }
-
 .highlight-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 30px;
-  justify-items: stretch; /* instead of center */
-  align-items: stretch;   /* ensures equal height in each row */
+  gap: 10px; /* smaller gap for compact look */
+  justify-items: stretch;
+  align-items: stretch;
 }
 
 .feature {
   display: flex;
-  flex-direction: column;
+  flex-direction: row; /* 🔹 icon left, text right */
   align-items: center;
-  justify-content: center; /* centers icon + text vertically */
   background-color: #f4f6f8;
-  padding: 20px;
+  padding: 15px 20px; /* reduced padding */
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
   transition: transform 0.2s ease-in-out;
-  min-height: 160px; /* force equal card height */
+  min-height: 80px; /* 🔹 shorter card height */
 }
 
-
 .feature:hover {
-  transform: translateY(-5px);
+  transform: translateY(-3px);
 }
 
 .icon {
-  font-size: 2rem;
-  margin-bottom: 10px;
+  font-size: 1.8rem;
+  margin-right: 12px; /* space between icon and text */
   color: #0a3d62;
 }
 
@@ -20628,7 +20625,6 @@ input[type="time"]::-webkit-calendar-picker-indicator {
   color: #333;
   margin: 0;
 }
-
 
 /* Portfolio Section Styling */
 .portfolio-section {
